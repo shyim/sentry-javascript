@@ -43,7 +43,7 @@
     "@sentry/core": "9.23.0",
     "@sentry/node": "9.23.0",
     "@sentry/vite-plugin": "^3.2.4",
-    "glob": "11.0.1"
+    "glob": "14.0.6"
   },
   "devDependencies": {
     "@react-router/dev": "^7.1.5",

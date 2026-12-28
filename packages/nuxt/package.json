@@ -53,7 +53,7 @@
   },
   "devDependencies": {
     "@nuxt/module-builder": "^0.8.4",
-    "nuxt": "^3.13.2"
+    "nuxt": "^4.6.4"
   },
   "scripts": {
     "build": "run-s build:types build:transpile",
